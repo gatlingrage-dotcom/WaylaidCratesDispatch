@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Waylaid Crates Dispatch
+## Notes: An auction house tab for Waylaid Crate materials, the cheapest crate to fill, and Craftsman's Writ items.
+## Version: 1.5.0
+## Author: gatlingrage-dotcom
+## X-License: MIT
+## SavedVariablesPerCharacter: WaylaidCratesDispatchDB
+## IconTexture: Interface\Icons\INV_Crate_01
+
+Libs\LibStub.lua
+Libs\LibAHTab.lua
+Data.lua
+WritData.lua
+Core.lua
+UI.lua
