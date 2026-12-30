@@ -5,4 +5,8 @@ manual-changelog:
   markup-type: markdown
 
 ignore:
-  - .gitignore
+  - .git
+  - .github
+  - .pkgmeta
+  - CHANGES.txt
+  - changes.txt
